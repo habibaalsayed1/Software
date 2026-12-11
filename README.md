@@ -1,1 +1,2 @@
-# Software
+AI Helper: Safe or Sus? — CpE 508
+Replace index.html, questions.json, server.py and join.html in the existing GitHub repo. Commit changes; Render auto-deploys. Free Python service: pip install -r requirements.txt; python server.py. Open deployed HTTPS URL; game intro creates QR room. Eight questions, four choices, ten-second countdowns. Nicknames and scores in memory; free service may sleep. Offline HTML supports shared-screen practice.

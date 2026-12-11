@@ -1,0 +1,146 @@
+[
+  {
+    "title": "Trust Shock",
+    "prompt": "An AI suggestion looks super clean and confident, so you accept it — and it immediately breaks everything.",
+    "code": "",
+    "choices": [
+      "Safe!",
+      "SUS! (Trust Shock)",
+      "Total Genius Move",
+      "Free Pizza"
+    ],
+    "correct": 1,
+    "why": "Correct: SUS! A clean and confident suggestion can still be wrong. This is the trust-shock problem: confidence is not proof.",
+    "jokes": [
+      "I promise it was elegant for three whole seconds.",
+      "Confidence level: dramatic. Reliability level: pending.",
+      "Surprise! Pretty code can still explode."
+    ]
+  },
+  {
+    "title": "Speed Mode",
+    "prompt": "You’re doing quick, repetitive busywork. Which AI style keeps you moving fastest?",
+    "code": "",
+    "choices": [
+      "Quick Auto-Complete",
+      "A 15-field form",
+      "A long debate",
+      "Turning off your Wi-Fi"
+    ],
+    "correct": 0,
+    "why": "Inline was fastest on the study’s simple parsing task; the best mode depends on the task.",
+    "jokes": [
+      "At last, a job built for tab-completion.",
+      "I can save you time, as long as you don't ask me to philosophize.",
+      "Busywork detected. Turbo mode activated."
+    ]
+  },
+  {
+    "title": "Debug Detective",
+    "prompt": "Everything is breaking in weird ways and you need to figure out why. Which AI style helps most?",
+    "code": "",
+    "choices": [
+      "Chatting through the steps",
+      "Blindly clicking \"Accept\"",
+      "Guessing with your eyes closed",
+      "Blaming the keyboard"
+    ],
+    "correct": 0,
+    "why": "Chat gave higher correctness on complex tasks with no reliable time penalty versus Inline in this study.",
+    "jokes": [
+      "The keyboard has requested legal representation.",
+      "I can help debug, but not if you close your eyes first.",
+      "Step one: maybe stop blaming the hardware."
+    ]
+  },
+  {
+    "title": "Training Wheels",
+    "prompt": "You’re brand-new to a task and unsure what rules or inputs apply. What helps like training wheels?",
+    "code": "",
+    "choices": [
+      "A structured form with clear prompts",
+      "Pure vibes",
+      "Randomly deleting things",
+      "Asking a magic 8-ball"
+    ],
+    "correct": 0,
+    "why": "Structured prompts helped novices particularly on medium-complexity tasks by making requirements and checks explicit.",
+    "jokes": [
+      "Pure vibes are not yet a verified software method.",
+      "Magic 8-ball methodology remains under peer review.",
+      "Structure: because chaos is a terrible onboarding plan."
+    ]
+  },
+  {
+    "title": "Rejection Spiral",
+    "prompt": "You reject 5 bad AI suggestions in a row and your brain feels completely fried.",
+    "code": "",
+    "choices": [
+      "Smooth Sailing",
+      "SUS! (Rejection Spiral)",
+      "Peak Productivity",
+      "Nap Time"
+    ],
+    "correct": 1,
+    "why": "The paper describes rejection spirals and links rejection streaks and pause clusters with switching from Inline to Chat.",
+    "jokes": [
+      "I generated five ideas. Sadly, all five were crimes.",
+      "Peak productivity has left the chat.",
+      "Honestly, nap time was emotionally tempting."
+    ]
+  },
+  {
+    "title": "Best Habit",
+    "prompt": "Which habit gets you the best results without burning out?",
+    "code": "",
+    "choices": [
+      "Accepting ~half and tweaking the rest",
+      "Accepting 100% without looking",
+      "Rejecting 100% out of stubbornness",
+      "Letting your cat walk on the keys"
+    ],
+    "correct": 0,
+    "why": "In this study, Inline correctness peaked near 48% acceptance (exploratory). Review and adapt useful suggestions; this is not a universal quota or a proven burnout-prevention rule.",
+    "jokes": [
+      "Your cat has bold ideas but weak documentation.",
+      "Blind trust and total stubbornness are both exhausting hobbies.",
+      "Moderation: surprisingly powerful, annoyingly sensible."
+    ]
+  },
+  {
+    "title": "Energy Drain",
+    "prompt": "What secretly drains your energy over a long session, even when AI is 'helping'?",
+    "code": "",
+    "choices": [
+      "Constantly checking, fixing, and switching",
+      "Getting an answer that works right away",
+      "Drinking water",
+      "Blink breaks"
+    ],
+    "correct": 0,
+    "why": "Correct: Constantly checking, fixing, and switching. That ongoing verification work is exactly what makes AI assistance mentally tiring over time.",
+    "jokes": [
+      "Context switching: the cardio workout nobody asked for.",
+      "Hydration is innocent in this case.",
+      "Blink breaks are not the villain today."
+    ]
+  },
+  {
+    "title": "Final Vibe Check",
+    "prompt": "How do you avoid getting tricked by a 'Sus' AI?",
+    "code": "",
+    "choices": [
+      "Match the AI style to the task & double-check",
+      "Trust every confident answer blindly",
+      "Never use AI for anything ever",
+      "Vote out your laptop"
+    ],
+    "correct": 0,
+    "why": "Correct: Match the AI style to the task and double-check. That is the main lesson of the presentation: use AI strategically, then verify like an engineer.",
+    "jokes": [
+      "Voting out the laptop may feel good, but it is not in the rubric.",
+      "Never using AI ever is dramatic, not necessarily wise.",
+      "Correct answer: be smart, not hypnotized."
+    ]
+  }
+]
